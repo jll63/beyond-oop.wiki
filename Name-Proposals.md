@@ -2,6 +2,10 @@ Suggest a name and provide a brief rationale. Add a subpage for a longer explana
 
 ## Expressive Programming
 In reference to the [Expression Problem](http://wiki.c2.com/?ExpressionProblem): thanks to free functions and open methods, we solve it.
+```
+types += behavior
+behavior += types
+```
 
 ## Neoclassical Programming
 We bring back good old ideas, and join them with modern ones. So it's a continuation of modern design, with the good classical ideas.
