@@ -9,3 +9,6 @@ behaviors += types
 
 ## Neoclassical Programming
 We bring back good old ideas, and join them with modern ones. So it's a continuation of modern design, with the good classical ideas.
+
+## Extendable Programming
+Allows extending hierarchies and their functions. (Alternative: extendible, extensible, but the differences may be too subtle or nil.)
