@@ -12,3 +12,6 @@ We bring back good old ideas, and join them with modern ones. So it's a continua
 
 ## Extendable Programming
 Allows extending hierarchies and their functions. (Alternative: extendible, extensible, but the differences may be too subtle or nil.)
+
+## Open Ended Programming, Open Range Programming
+Same idea as Expressive and Extendable: it's open in all directions.
